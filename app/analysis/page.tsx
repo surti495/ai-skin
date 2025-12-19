@@ -1,11 +1,11 @@
-'use client'
+import { Suspense } from 'react';
+import AnalysisClient from './AnalysisClient';
 
-import { useSearchParams } from 'next/navigation'
-import SkinAnalysis from '@/components/SkinAnalysis'
 
 export default function AnalysisPage() {
-  const searchParams = useSearchParams()
-  const image = searchParams.get('image')
-
-  return <SkinAnalysis image={image || undefined} />
+  return (
+    <Suspense fallback={<div>Loading analysis...</div>}>
+      <AnalysisClient />
+    </Suspense>
+  );
 }
