@@ -20,8 +20,8 @@ import Link from 'next/link'
 export default function ProfilePage() {
   const [isEditing, setIsEditing] = useState(false)
   const [profile, setProfile] = useState({
-    name: 'Alex Johnson',
-    email: 'alex.johnson@example.com',
+    name: 'sukriti mahato',
+    email: 'sukriti.mahato@example.com',
     joinDate: 'January 2023',
     location: 'New York, NY',
     bio: 'Skincare enthusiast focused on oil control and anti-aging. Love trying new products and tracking progress.',
